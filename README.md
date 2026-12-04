@@ -2,18 +2,18 @@
 
 Remove pendrive safely.
 
-## Information
+---
 
- - [Repository MiRemovePendrive](https://github.com/profmugomes/miremovependrive)
-
-## System Requirement
+## 🧩 System Requirement
 
 ### Linux
 
-- Ubuntu 24.04 LTS or higher
-- udisks2
+ - Ubuntu 26.04 or higher
+ - Graphics: GPU with OpenGL support (required for 3D acceleration)
+ 
+---
 
-## 👤 Autor
+## 👤 Author
 
 **Murilo Gomes**
 
@@ -27,7 +27,7 @@ Remove pendrive safely.
 
 The MiRemovePendrive is provided under:
 
-[SPDX-License-Identifier: GPL-2.0-only](https://github.com/profmugomes/miremovependrive/blob/main/LICENSE)
+[SPDX-License-Identifier: GPL-2.0-only](https://spdx.org/licenses/GPL-2.0-only.html)
 
 Beign under the terms of the GNU General Public License version 2 only.
 
