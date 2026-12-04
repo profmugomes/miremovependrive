@@ -23,7 +23,7 @@ import (
 	"github.com/profmugomes/mgsmartflow/v3"
 )
 
-const VERSION_APP string = "5.0.0"
+const VERSION_APP string = "6.0.0"
 var a fyne.App
 
 func convertBytes(value float64) string {
